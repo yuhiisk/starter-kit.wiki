@@ -36,7 +36,12 @@ $ npm start -- -sp
 ```
 
 ## Sass
-[orange-tabby](https://github.com/yuhiisk/orange-tabby) を使用しています。
+submoduleとして [orange-tabby](https://github.com/yuhiisk/orange-tabby) を使用することができます。
+orange-tabby は yuhiisk が作ったWebサイト構築用のscssテンプレートです。
+
+```
+$ git submodule init && git submodule update
+```
 
 ### Compassを使う
 ```
